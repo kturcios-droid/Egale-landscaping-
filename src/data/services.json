@@ -1,0 +1,7 @@
+[
+  { "id": 1, "name": "Lawn Care", "price": "From $45 / visit", "description": "Weekly mowing, edging, fertilizing and weed control to keep your lawn thick and green." },
+  { "id": 2, "name": "Garden Design", "price": "Free consultation", "description": "Custom planting plans with native, low-maintenance flowers, shrubs and trees." },
+  { "id": 3, "name": "Patios & Walkways", "price": "Quotes on request", "description": "Pavers, stone and retaining walls built to last through every season." },
+  { "id": 4, "name": "Tree & Shrub Trimming", "price": "From $75 / hour", "description": "Safe pruning and removal that keeps your trees healthy and your property clear." },
+  { "id": 5, "name": "Seasonal Cleanup", "price": "From $120", "description": "Spring and fall leaf removal, mulching and bed preparation." }
+]
